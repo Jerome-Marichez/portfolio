@@ -18,7 +18,8 @@
  * (2026-10-04, issue #36). Textes de reference mis a jour par l'assistant, sur
  * delegation de Jerome MARICHEZ en session (2026-12-02, issue #69) : nouvelle
  * « marque de fabrique », chapo des axes reduit a sa premiere phrase ; contexte de
- * la mission Decathlon ajoute (issue #71). L'intention
+ * la mission Decathlon ajoute (issue #71) ; profil d'A propos mis en coherence
+ * (issue #73). L'intention
  * (decouper sans reecrire) est inchangee.
  */
 import { render, screen } from '@testing-library/react'
@@ -30,17 +31,18 @@ import { AccueilView } from '@/views/AccueilView'
 import { AProposView } from '@/views/AProposView'
 
 const PROFIL_ORIGINE =
-  "Ingénieur logiciel et chef de projet, dix ans d'expérience, toujours en petite équipe ou en " +
-  "autonomie complète. Lead tech sur le produit que j'ai conçu, ingénieur fullstack sur ceux que " +
-  "je n'ai pas créés, chef de projet quand il faut aller chercher la décision plutôt que " +
-  "l'attendre. " +
+  "Ingénieur logiciel et chef de projet, dix ans d'expérience, le plus souvent en petite équipe " +
+  "ou en autonomie complète. Lead tech sur le produit que j'ai conçu, ingénieur fullstack sur ceux " +
+  "que je n'ai pas créés, Technical Product Manager en mission, chef de projet quand il faut aller " +
+  "chercher la décision plutôt que l'attendre. " +
   'Je commence par dialoguer pour comprendre les enjeux business, puis je propose la solution ' +
   "technique qui y répond. Je conçois, je livre, je recette puis j'exploite, donc je paie moi-même " +
   "le prix de mes choix d'architecture. La qualité et les chaînes d'intégration continue, je les ai " +
   "définies puis améliorées dans des équipes qui n'en avaient pas. Certifié ISTQB Foundation, et " +
-  'développeur autant que testeur. Côté data, des sujets ouverts à ma propre initiative et choisis ' +
-  'sur le problème plutôt que sur la mode : règles métier contre la fraude, clustering pour la ' +
-  'segmentation, LLM quand il faut du langage.'
+  'développeur autant que testeur. Côté data et IA, des sujets souvent ouverts à ma propre ' +
+  'initiative et choisis sur le problème plutôt que sur la mode : règles métier contre la fraude, ' +
+  'clustering pour la segmentation, réseaux de neurones pour anticiper un échec, LLM quand il faut ' +
+  "du langage, SLM distillés d'un modèle frontier."
 
 const IA_ORIGINE =
   "Ma marque de fabrique : l'IA comme accélérateur, la preuve comme garde-fou. " +
