@@ -17,7 +17,8 @@
  * Test ecrit par l'assistant sur delegation de Jerome MARICHEZ en session
  * (2026-10-04, issue #36). Textes de reference mis a jour par l'assistant, sur
  * delegation de Jerome MARICHEZ en session (2026-12-02, issue #69) : nouvelle
- * « marque de fabrique », chapo des axes reduit a sa premiere phrase. L'intention
+ * « marque de fabrique », chapo des axes reduit a sa premiere phrase ; contexte de
+ * la mission Decathlon ajoute (issue #71). L'intention
  * (decouper sans reecrire) est inchangee.
  */
 import { render, screen } from '@testing-library/react'
@@ -50,6 +51,9 @@ const IA_ORIGINE =
 const CHAPO_ORIGINE = 'Ces quatre axes ne sont pas quatre métiers mis côte à côte.'
 
 const CONTEXTES_ORIGINE: Record<string, string> = {
+  Decathlon:
+    "Mission sur site à Villeneuve-d'Ascq. Échanges avec des interlocuteurs francophones et non " +
+    'francophones.',
   Acetelecom:
     'Éditeur lillois de campagnes multicanales vendues à des grands comptes de la distribution, de ' +
     "l'assurance et de la banque. Équipe de trois, deux développeurs et un PO, sans QA, sans équipe " +
