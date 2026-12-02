@@ -6,12 +6,20 @@ Site CV de **Jérôme Marichez**, ingénieur logiciel à Lille. Il existe pour *
 poste**, et le succès se mesure à une chose : le recruteur qui arrive accorde l'entretien.
 
 **Positionnement, l'intitulé LinkedIn fait foi : Ingénieur Full Stack | IA | QA |
-Data-Driven.** Dix ans d'expérience, toujours en petite équipe ou en autonomie complète.
+Data-Driven.** Dix ans d'expérience, le plus souvent en petite équipe ou en autonomie
+complète (le site dit « le plus souvent », jamais « toujours »).
 
-Quatre axes, **une seule pratique**. Ce ne sont pas quatre métiers juxtaposés : ils
-tiennent ensemble parce que les équipes où Jérôme a travaillé n'avaient ni QA, ni ops, ni
-équipe data. Ce qui manquait, il l'a construit. Aucun contenu ne doit leur donner un ordre
-ni une hiérarchie.
+**Depuis 2026, un contexte tout autre** : mission de **Technical Product Manager en
+indépendant chez Decathlon**, une grande organisation, sur site à Villeneuve-d'Ascq, avec
+des interlocuteurs francophones et non francophones. Le récit « petite équipe sans QA ni
+ops » ne s'y applique pas : ne jamais fondre Decathlon dans ce récit, ni l'inverse. Seule
+l'année (2026) est affichée, à la demande de Jérôme MARICHEZ.
+
+Quatre axes, **une seule pratique**. Ce ne sont pas quatre métiers juxtaposés : jusqu'en
+2026, ils tenaient ensemble parce que les équipes où Jérôme a travaillé n'avaient ni QA, ni
+ops, ni équipe data. Ce qui manquait, il l'a construit. Cette explication vit dans les
+expériences, plus dans le chapo des axes (phrase retirée à sa demande, 2026-12-02). Aucun
+contenu ne doit donner aux axes un ordre ni une hiérarchie.
 
 **L'encadrement se raconte dans les expériences, jamais dans le titre** : alternants et
 stagiaires développeurs, prestataires recrutés et mesurés, équipes marketing et SEO-SEA,
@@ -46,7 +54,7 @@ serait plus vendeuse. Ces règles priment sur toute considération marketing.
 |----------|-------------------|
 | ISTQB **Avancé**, Automatisation de test | **ISTQB Foundation** uniquement |
 | management, lead ou mentorat de **développeurs** | Encadrement d'**alternants et stagiaires développeurs, de prestataires, d'équipes marketing et SEO-SEA**. Titre réel : « Lead tech » sur Sms En Masse |
-| « en collaboration avec l'Universitat de Barcelona » | Méthode **publiée sur arXiv**, qu'il a **implémentée lui-même** puis industrialisée |
+| « en collaboration avec l'Universitat de Barcelona », modèle TensorFlow « industrialisé » ou « en production » | Méthode **publiée sur arXiv**, qu'il a **implémentée lui-même** en **prototype** (confirmé par Jérôme MARICHEZ, 2026-12-02) |
 | LangChain, LlamaIndex, tout **framework** RAG | Le **RAG comme technique** : recherche vectorielle PostgreSQL et API, fait **maison** |
 | AppsFlyer, Adjust, Amplitude, Tealium, Adobe | Mobile : **Firebase Analytics et Crashlytics** seuls. Web : GTM web et server-side, Measurement Protocol, GA, Matomo, CMP |
 | Meta Ads, LinkedIn Ads | Google Ads, Bing Ads, SEO / SEA / SMA |
@@ -67,7 +75,10 @@ serait plus vendeuse. Ces règles priment sur toute considération marketing.
 - Une certification ne porte de lien que si son **justificatif** a été fourni. Aucune URL
   ne s'invente ni ne s'approxime ; un lien mort est pire que pas de lien.
 - **Aucun témoignage, aucun tarif, aucune disponibilité**, aucun client non cité dans les
-  CV.
+  CV. **Exception : Decathlon**, ajouté à la demande de Jérôme MARICHEZ (2026-12-02). Pour
+  cette mission, absente des CV, son texte LinkedIn fait foi ; rien ne s'y ajoute.
+- **SLM** est revendiqué au titre de la **distillation d'un modèle frontier vers des
+  modèles légers** chez Decathlon. Aucun autre SLM ne s'invente.
 - Les **CV de référence** vivent dans `/Users/nicolasb/Documents/CV/MES CV/` (six versions
   ciblées, la plus complète est *Ingénieur Fullstack & Chef de Projet*). En cas de doute sur
   un chiffre, une date ou un périmètre, **ce sont eux qui font foi**, pas la mémoire de
