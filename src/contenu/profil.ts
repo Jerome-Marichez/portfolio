@@ -25,8 +25,10 @@ export const profil: IProfil = {
       'il faut du langage.',
   ],
   differenciationIaAugmentee: [
-    'Ma marque de fabrique, le développement en IA augmentée piloté par les tests.',
-    'Claude Code et Gemini au quotidien, outillés par des agents, des hooks, des skills et des ' +
-      'serveurs MCP internes, et le test qui fait foi avant, pendant et après la génération.',
+    "Ma marque de fabrique, l'IA tenue par la preuve, dans les produits que je livre comme dans la " +
+      'façon de les construire.',
+    "Dans les produits : machine learning, LLM et SLM, évalués sur des jeux de données avant d'être " +
+      'déployés. Dans mon code : Claude Code et Gemini au quotidien, outillés par des agents, des ' +
+      'hooks, des skills et des serveurs MCP internes. Partout, le test fait foi avant, pendant et après.',
   ],
 }

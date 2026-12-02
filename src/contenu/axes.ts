@@ -23,10 +23,10 @@ export const axes: IAxe[] = [
   {
     nom: 'IA',
     phrase:
-      "L'IA appliquée et l'IA pour programmer, avec la même exigence de preuve. " +
-      'Réseaux de neurones sous TensorFlow, Claude sur Vertex AI, travaux de recherche appliquée ' +
-      'publiés en archive ouverte. Au quotidien, le développement en IA augmentée piloté par les ' +
-      "tests : Claude Code et Gemini pour l'implémentation, tests et tests de mutation comme juge.",
+      'Vertex AI, SLM, LLM, Machine Learning\n' +
+      'De la publication scientifique au modèle industrialisé, jugé sur des jeux de données ' +
+      "d'évaluation plutôt que sur des impressions. Et pour programmer, Claude Code et Gemini sous " +
+      'le contrôle des tests.',
     preuves: [
       {
         chiffre: 'Une méthode publiée sur arXiv, implémentée par mes soins puis industrialisée',

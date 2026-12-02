@@ -22,14 +22,11 @@ export const accroches = {
   axes: 'Quatre axes, une seule pratique',
 
   /**
-   * Phrase qui empeche la lecture « candidat qui ratisse large ». Elle dit
-   * pourquoi les quatre axes tiennent ensemble, ce que les CV expliquent par le
-   * contexte : des equipes sans QA, sans ops et sans equipe data.
+   * Phrase qui empeche la lecture « candidat qui ratisse large ». La seconde
+   * phrase (des equipes sans QA, sans ops et sans equipe data) a ete retiree a la
+   * demande de Jerome MARICHEZ, 2026-12-02 (issue #69).
    */
-  axesChapo: [
-    'Ces quatre axes ne sont pas quatre métiers mis côte à côte.',
-    "Ils tiennent ensemble parce que les équipes où j'ai travaillé n'avaient ni QA, ni ops, ni équipe data : ce qui manquait, je l'ai construit.",
-  ],
+  axesChapo: ['Ces quatre axes ne sont pas quatre métiers mis côte à côte.'],
 
   /** Invitation de fin d'accueil, vers la lecture detaillee. */
   suite: 'La suite en détail',
