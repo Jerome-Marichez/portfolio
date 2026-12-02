@@ -42,10 +42,10 @@ const PROFIL_ORIGINE =
   'segmentation, LLM quand il faut du langage.'
 
 const IA_ORIGINE =
-  "Ma marque de fabrique, l'IA tenue par la preuve, dans les produits que je livre comme dans la " +
-  "façon de les construire. Dans les produits : machine learning, LLM et SLM, évalués sur des jeux de données avant d'être " +
-  'déployés. Dans mon code : Claude Code et Gemini au quotidien, outillés par des agents, des ' +
-  'hooks, des skills et des serveurs MCP internes. Partout, le test fait foi avant, pendant et après.'
+  "Ma marque de fabrique : l'IA comme accélérateur, la preuve comme garde-fou. " +
+  "Qu'elle écrive du code, réponde à un client ou prédise un échec, une IA est dangereuse quand " +
+  'elle paraît juste. Je la soumets toujours au même contrôle : critères posés avant, ' +
+  'évaluations sur jeux de données, tests qui tranchent.'
 
 const CHAPO_ORIGINE = 'Ces quatre axes ne sont pas quatre métiers mis côte à côte.'
 
