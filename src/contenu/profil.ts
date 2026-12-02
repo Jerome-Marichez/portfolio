@@ -11,22 +11,25 @@ export const profil: IProfil = {
   // ans : sa parole fait foi sur son propre parcours. Voir le compte rendu final.
   anneesExperience: 10,
   paragraphes: [
-    "Ingénieur logiciel et chef de projet, dix ans d'expérience, toujours en petite équipe ou en " +
-      'autonomie complète.',
+    "Ingénieur logiciel et chef de projet, dix ans d'expérience, le plus souvent en petite équipe " +
+      'ou en autonomie complète.',
     "Lead tech sur le produit que j'ai conçu, ingénieur fullstack sur ceux que je n'ai pas créés, " +
-      "chef de projet quand il faut aller chercher la décision plutôt que l'attendre.",
+      'Technical Product Manager en mission, chef de projet quand il faut aller chercher la ' +
+      "décision plutôt que l'attendre.",
     'Je commence par dialoguer pour comprendre les enjeux business, puis je propose la solution ' +
       "technique qui y répond. Je conçois, je livre, je recette puis j'exploite, donc je paie " +
       "moi-même le prix de mes choix d'architecture.",
     "La qualité et les chaînes d'intégration continue, je les ai définies puis améliorées dans des " +
       "équipes qui n'en avaient pas. Certifié ISTQB Foundation, et développeur autant que testeur.",
-    'Côté data, des sujets ouverts à ma propre initiative et choisis sur le problème plutôt que ' +
-      'sur la mode : règles métier contre la fraude, clustering pour la segmentation, LLM quand ' +
-      'il faut du langage.',
+    'Côté data et IA, des sujets souvent ouverts à ma propre initiative et choisis sur le problème ' +
+      'plutôt que sur la mode : règles métier contre la fraude, clustering pour la segmentation, ' +
+      "réseaux de neurones pour anticiper un échec, LLM quand il faut du langage, SLM distillés d'un " +
+      'modèle frontier.',
   ],
   differenciationIaAugmentee: [
-    'Ma marque de fabrique, le développement en IA augmentée piloté par les tests.',
-    'Claude Code et Gemini au quotidien, outillés par des agents, des hooks, des skills et des ' +
-      'serveurs MCP internes, et le test qui fait foi avant, pendant et après la génération.',
+    "Ma marque de fabrique : l'IA comme accélérateur, la preuve comme garde-fou.",
+    "Qu'elle écrive du code, réponde à un client ou prédise un échec, une IA est dangereuse quand " +
+      'elle paraît juste. Je la soumets toujours au même contrôle : critères posés avant, ' +
+      'évaluations sur jeux de données, tests qui tranchent.',
   ],
 }

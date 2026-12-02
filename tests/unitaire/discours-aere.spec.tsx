@@ -10,12 +10,17 @@
  *   (issue #49, decision de Jerome MARICHEZ) ; un <p> par entree
  *   de `profil.paragraphes` (5) ; texte d'origine intact ; methode en 2 paragraphes.
  * - Accueil : aucune annotation (aside), retiree a la demande de Jerome MARICHEZ ;
- *   `axesChapo` et `differenciationIaAugmentee` rendent 2 paragraphes chacun.
+ *   `differenciationIaAugmentee` rend 2 paragraphes, `axesChapo` un seul.
  * - ExperienceBloc : un <p> par entree de `contexte` (2), texte d'origine intact.
  * Pas de mock : les vraies donnees de `src/contenu`. Niveau : unitaire.
  *
  * Test ecrit par l'assistant sur delegation de Jerome MARICHEZ en session
- * (2026-10-04, issue #36).
+ * (2026-10-04, issue #36). Textes de reference mis a jour par l'assistant, sur
+ * delegation de Jerome MARICHEZ en session (2026-12-02, issue #69) : nouvelle
+ * « marque de fabrique », chapo des axes reduit a sa premiere phrase ; contexte de
+ * la mission Decathlon ajoute (issue #71) ; profil d'A propos mis en coherence
+ * (issue #73). L'intention
+ * (decouper sans reecrire) est inchangee.
  */
 import { render, screen } from '@testing-library/react'
 import { ExperienceBloc } from '@/components/ExperienceBloc'
@@ -26,27 +31,31 @@ import { AccueilView } from '@/views/AccueilView'
 import { AProposView } from '@/views/AProposView'
 
 const PROFIL_ORIGINE =
-  "Ingénieur logiciel et chef de projet, dix ans d'expérience, toujours en petite équipe ou en " +
-  "autonomie complète. Lead tech sur le produit que j'ai conçu, ingénieur fullstack sur ceux que " +
-  "je n'ai pas créés, chef de projet quand il faut aller chercher la décision plutôt que " +
-  "l'attendre. " +
+  "Ingénieur logiciel et chef de projet, dix ans d'expérience, le plus souvent en petite équipe " +
+  "ou en autonomie complète. Lead tech sur le produit que j'ai conçu, ingénieur fullstack sur ceux " +
+  "que je n'ai pas créés, Technical Product Manager en mission, chef de projet quand il faut aller " +
+  "chercher la décision plutôt que l'attendre. " +
   'Je commence par dialoguer pour comprendre les enjeux business, puis je propose la solution ' +
   "technique qui y répond. Je conçois, je livre, je recette puis j'exploite, donc je paie moi-même " +
   "le prix de mes choix d'architecture. La qualité et les chaînes d'intégration continue, je les ai " +
   "définies puis améliorées dans des équipes qui n'en avaient pas. Certifié ISTQB Foundation, et " +
-  'développeur autant que testeur. Côté data, des sujets ouverts à ma propre initiative et choisis ' +
-  'sur le problème plutôt que sur la mode : règles métier contre la fraude, clustering pour la ' +
-  'segmentation, LLM quand il faut du langage.'
+  'développeur autant que testeur. Côté data et IA, des sujets souvent ouverts à ma propre ' +
+  'initiative et choisis sur le problème plutôt que sur la mode : règles métier contre la fraude, ' +
+  'clustering pour la segmentation, réseaux de neurones pour anticiper un échec, LLM quand il faut ' +
+  "du langage, SLM distillés d'un modèle frontier."
 
 const IA_ORIGINE =
-  'Ma marque de fabrique, le développement en IA augmentée piloté par les tests. Claude Code et ' +
-  'Gemini au quotidien, outillés par des agents, des hooks, des skills et des serveurs MCP internes, ' +
-  'et le test qui fait foi avant, pendant et après la génération.'
+  "Ma marque de fabrique : l'IA comme accélérateur, la preuve comme garde-fou. " +
+  "Qu'elle écrive du code, réponde à un client ou prédise un échec, une IA est dangereuse quand " +
+  'elle paraît juste. Je la soumets toujours au même contrôle : critères posés avant, ' +
+  'évaluations sur jeux de données, tests qui tranchent.'
 
-const CHAPO_ORIGINE =
-  "Ces quatre axes ne sont pas quatre métiers mis côte à côte. Ils tiennent ensemble parce que les équipes où j'ai travaillé n'avaient ni QA, ni ops, ni équipe data : ce qui manquait, je l'ai construit."
+const CHAPO_ORIGINE = 'Ces quatre axes ne sont pas quatre métiers mis côte à côte.'
 
 const CONTEXTES_ORIGINE: Record<string, string> = {
+  Decathlon:
+    "Mission sur site à Villeneuve-d'Ascq. Échanges avec des interlocuteurs francophones et non " +
+    'francophones.',
   Acetelecom:
     'Éditeur lillois de campagnes multicanales vendues à des grands comptes de la distribution, de ' +
     "l'assurance et de la banque. Équipe de trois, deux développeurs et un PO, sans QA, sans équipe " +
@@ -77,8 +86,8 @@ describe('profil et accroches, decoupes sans reecriture', () => {
     expect(profil.differenciationIaAugmentee.join(' ')).toBe(IA_ORIGINE)
   })
 
-  it("axesChapo : 2 entrees, texte d'origine intact", () => {
-    expect(accroches.axesChapo).toHaveLength(2)
+  it("axesChapo : 1 entree, texte d'origine intact", () => {
+    expect(accroches.axesChapo).toHaveLength(1)
     expect(accroches.axesChapo.join(' ')).toBe(CHAPO_ORIGINE)
   })
 })
@@ -123,13 +132,13 @@ describe('AccueilView', () => {
     expect(screen.getByRole('link', { name: 'Télécharger le CV (PDF)' })).toBeTruthy()
   })
 
-  it('rend la methode et le chapo des axes en 2 paragraphes chacun', () => {
+  it('rend la methode en 2 paragraphes et le chapo des axes en 1', () => {
     render(<AccueilView />)
     for (const texte of [...profil.differenciationIaAugmentee, ...accroches.axesChapo]) {
       expect(screen.getByText(texte, { selector: 'p' })).toBeTruthy()
     }
     expect(profil.differenciationIaAugmentee).toHaveLength(2)
-    expect(accroches.axesChapo).toHaveLength(2)
+    expect(accroches.axesChapo).toHaveLength(1)
   })
 })
 

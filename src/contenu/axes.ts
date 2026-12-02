@@ -23,13 +23,14 @@ export const axes: IAxe[] = [
   {
     nom: 'IA',
     phrase:
-      "L'IA appliquée et l'IA pour programmer, avec la même exigence de preuve. " +
-      'Réseaux de neurones sous TensorFlow, Claude sur Vertex AI, travaux de recherche appliquée ' +
-      'publiés en archive ouverte. Au quotidien, le développement en IA augmentée piloté par les ' +
-      "tests : Claude Code et Gemini pour l'implémentation, tests et tests de mutation comme juge.",
+      'Vertex AI, SLM, LLM, Machine Learning\n' +
+      "L'IA pour le machine learning et l'IA pour programmer, avec la même exigence de preuve. " +
+      'Des modèles portés de la publication scientifique au prototype, jugés sur des jeux ' +
+      "de données d'évaluation plutôt que sur des impressions. Du code écrit avec Claude Code et " +
+      'Gemini, sous le contrôle des tests.',
     preuves: [
       {
-        chiffre: 'Une méthode publiée sur arXiv, implémentée par mes soins puis industrialisée',
+        chiffre: 'Une méthode publiée sur arXiv, prototypée par mes soins',
         contexte:
           'Modèle supervisé à réseaux de neurones sous TensorFlow pour anticiper les échecs de dépôt vocal',
       },
@@ -37,6 +38,11 @@ export const axes: IAxe[] = [
         chiffre: "Claude sur Vertex AI en production, certification à l'appui",
         contexte:
           'Assistant de réponse au support de niveau 1, recherche vectorielle PostgreSQL développée sans framework',
+      },
+      {
+        chiffre: 'Un modèle frontier distillé vers des modèles légers',
+        contexte:
+          'Routage par classification, qualité mesurée sur des jeux de données (Decathlon, 2026)',
       },
       {
         chiffre: "166 leçons d'un agent de code, descendues en contrôles",

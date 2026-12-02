@@ -50,7 +50,7 @@ serait plus vendeuse. Ces règles priment sur toute considération marketing.
 | LangChain, LlamaIndex, tout **framework** RAG | Le **RAG comme technique** : recherche vectorielle PostgreSQL et API, fait **maison** |
 | AppsFlyer, Adjust, Amplitude, Tealium, Adobe | Mobile : **Firebase Analytics et Crashlytics** seuls. Web : GTM web et server-side, Measurement Protocol, GA, Matomo, CMP |
 | Meta Ads, LinkedIn Ads | Google Ads, Bing Ads, SEO / SEA / SMA |
-| GraphQL, NestJS, Prisma, Gherkin, Cucumber, PyTorch | Voir la stack revendiquée dans le `README.md` |
+| GraphQL, NestJS, Prisma, Cucumber, PyTorch | Voir la stack revendiquée dans le `README.md`. **Gherkin** est autorisé depuis le 2026-12-02 : Jérôme MARICHEZ l'a pratiqué sur sa mission Decathlon |
 | cluster **Kubernetes** administré en propre | Cloud Run, Compute Engine **auto-scalées**, cloud functions, Pub/Sub, Vertex AI. L'absence de K8s se dit, c'est un argument de lucidité |
 | GTM attribué à **Verhoeven Joaillier** | GTM appartient à **Acetelecom**. Chez Verhoeven : Google Analytics, A/B testing, heatmaps |
 | **Truffle Capital** présenté comme employeur | **Client, en mission indépendante** (2017-2019). Le risque commercial et financier était le sien |
