@@ -1,11 +1,11 @@
 /**
  * Un article de blog, porté tel quel depuis l'ancien site (voir CLAUDE.md,
  * « on le porte, on ne le réécrit pas »). Le corps est une chaîne HTML écrite à
- * la main : il n'y a ni CMS, ni source distante, ni rendu Markdown, cinq
+ * la main : il n'y a ni CMS, ni source distante, ni rendu Markdown, six
  * articles ne justifiant aucun de ces mécanismes.
  *
- * `source` reste optionnel : un seul des cinq articles a d'abord paru ailleurs
- * (un post LinkedIn de Jérôme MARICHEZ), les quatre autres sont natifs à ce site.
+ * `source` reste optionnel : deux des six articles renvoient à leur
+ * source (un post LinkedIn de Jérôme MARICHEZ), les quatre autres n'en portent pas.
  */
 export interface IArticle {
   slug: string
