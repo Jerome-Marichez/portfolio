@@ -20,9 +20,8 @@ export const decathlon: IExperience = {
     "Benchmark des modèles et validation par les tests avant le déploiement d'une solution d'IA.",
     "Décisions d'architecture rédigées en ADR (Architecture Decision Records), pipelines CI/CD mis " +
       'en place.',
-    "Écriture automatisée de scénarios de test, couverture partielle mais fiable sur ce qu'elle " +
-      'couvre.',
-    "Cadrage des usages de l'IA : gestion des biais, limites techniques, choix des cas d'usage.",
+    'Écriture automatisée de scénarios de test, couverture partielle mais fiable.',
+    "Bonnes pratiques IA : gestion des biais, limites techniques, cadrage des cas d'usage.",
   ],
   stackTechnique: [],
   encadrement: null,
