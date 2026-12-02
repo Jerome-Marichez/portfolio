@@ -43,6 +43,8 @@
 
 .phrase {
   max-width: var(--colonne);
+  /* Un \n dans la phrase d'un axe y devient un retour a la ligne. */
+  white-space: pre-line;
   color: var(--encre);
   line-height: 1.6;
 }

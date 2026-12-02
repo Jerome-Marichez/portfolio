@@ -10,12 +10,15 @@
  *   (issue #49, decision de Jerome MARICHEZ) ; un <p> par entree
  *   de `profil.paragraphes` (5) ; texte d'origine intact ; methode en 2 paragraphes.
  * - Accueil : aucune annotation (aside), retiree a la demande de Jerome MARICHEZ ;
- *   `axesChapo` et `differenciationIaAugmentee` rendent 2 paragraphes chacun.
+ *   `differenciationIaAugmentee` rend 2 paragraphes, `axesChapo` un seul.
  * - ExperienceBloc : un <p> par entree de `contexte` (2), texte d'origine intact.
  * Pas de mock : les vraies donnees de `src/contenu`. Niveau : unitaire.
  *
  * Test ecrit par l'assistant sur delegation de Jerome MARICHEZ en session
- * (2026-10-04, issue #36).
+ * (2026-10-04, issue #36). Textes de reference mis a jour par l'assistant, sur
+ * delegation de Jerome MARICHEZ en session (2026-12-02, issue #69) : nouvelle
+ * « marque de fabrique », chapo des axes reduit a sa premiere phrase. L'intention
+ * (decouper sans reecrire) est inchangee.
  */
 import { render, screen } from '@testing-library/react'
 import { ExperienceBloc } from '@/components/ExperienceBloc'
@@ -39,12 +42,12 @@ const PROFIL_ORIGINE =
   'segmentation, LLM quand il faut du langage.'
 
 const IA_ORIGINE =
-  'Ma marque de fabrique, le développement en IA augmentée piloté par les tests. Claude Code et ' +
-  'Gemini au quotidien, outillés par des agents, des hooks, des skills et des serveurs MCP internes, ' +
-  'et le test qui fait foi avant, pendant et après la génération.'
+  "Ma marque de fabrique : l'IA comme accélérateur, la preuve comme garde-fou. " +
+  "Qu'elle écrive du code, réponde à un client ou prédise un échec, une IA est dangereuse quand " +
+  'elle paraît juste. Je la soumets toujours au même contrôle : critères posés avant, ' +
+  'évaluations sur jeux de données, tests qui tranchent.'
 
-const CHAPO_ORIGINE =
-  "Ces quatre axes ne sont pas quatre métiers mis côte à côte. Ils tiennent ensemble parce que les équipes où j'ai travaillé n'avaient ni QA, ni ops, ni équipe data : ce qui manquait, je l'ai construit."
+const CHAPO_ORIGINE = 'Ces quatre axes ne sont pas quatre métiers mis côte à côte.'
 
 const CONTEXTES_ORIGINE: Record<string, string> = {
   Acetelecom:
@@ -77,8 +80,8 @@ describe('profil et accroches, decoupes sans reecriture', () => {
     expect(profil.differenciationIaAugmentee.join(' ')).toBe(IA_ORIGINE)
   })
 
-  it("axesChapo : 2 entrees, texte d'origine intact", () => {
-    expect(accroches.axesChapo).toHaveLength(2)
+  it("axesChapo : 1 entree, texte d'origine intact", () => {
+    expect(accroches.axesChapo).toHaveLength(1)
     expect(accroches.axesChapo.join(' ')).toBe(CHAPO_ORIGINE)
   })
 })
@@ -123,13 +126,13 @@ describe('AccueilView', () => {
     expect(screen.getByRole('link', { name: 'Télécharger le CV (PDF)' })).toBeTruthy()
   })
 
-  it('rend la methode et le chapo des axes en 2 paragraphes chacun', () => {
+  it('rend la methode en 2 paragraphes et le chapo des axes en 1', () => {
     render(<AccueilView />)
     for (const texte of [...profil.differenciationIaAugmentee, ...accroches.axesChapo]) {
       expect(screen.getByText(texte, { selector: 'p' })).toBeTruthy()
     }
     expect(profil.differenciationIaAugmentee).toHaveLength(2)
-    expect(accroches.axesChapo).toHaveLength(2)
+    expect(accroches.axesChapo).toHaveLength(1)
   })
 })
 
