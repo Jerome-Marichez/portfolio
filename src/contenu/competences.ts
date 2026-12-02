@@ -56,6 +56,7 @@ export const competences: ICompetence[] = [
       'Recette manuelle et multi-plateformes',
       'Jira et Xray',
       'TDD',
+      'Scénarios Gherkin, écriture automatisée',
     ],
   },
   {
