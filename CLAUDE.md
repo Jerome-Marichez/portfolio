@@ -250,7 +250,7 @@ Convention **SemVer** (`MAJEUR.MINEUR.CORRECTIF`), version dans `package.json` (
 vérité), releases taguées `vX.Y.Z`. La release est **automatique** : à chaque push sur
 `main`, la CI lit la version et crée le tag et la release. **Toute modification fusionnée sur
 `main` DOIT donc bumper la version dans la même PR**, sinon rien n'est publié. Les
-**dépendances** sont soumises à la même exigence (`check-new-dependency.sh`) : un paquet dont
+**dépendances** sont soumises à la même exigence (garde-fou `check-new-dependency.sh` du niveau utilisateur) : un paquet dont
 la version ne respecte pas SemVer est **refusé**.
 
 ## Documentation

@@ -32,11 +32,6 @@
         "hooks": [
           {
             "type": "command",
-            "command": "bash \"$CLAUDE_PROJECT_DIR/.claude/hooks/check-new-dependency.sh\"",
-            "statusMessage": "Vérif nouvelle dépendance"
-          },
-          {
-            "type": "command",
             "command": "bash \"$CLAUDE_PROJECT_DIR/.claude/hooks/check-ci-before-publish.sh\"",
             "statusMessage": "Vérif pipeline avant publication"
           }
@@ -58,16 +53,6 @@
       {
         "matcher": "Write|Edit|MultiEdit",
         "hooks": [
-          {
-            "type": "command",
-            "command": "bash \"$CLAUDE_PROJECT_DIR/.claude/hooks/check-file-length.sh\"",
-            "statusMessage": "Vérif 300 lignes"
-          },
-          {
-            "type": "command",
-            "command": "bash \"$CLAUDE_PROJECT_DIR/.claude/hooks/remind-docs.sh\"",
-            "statusMessage": "Rappel doc / README"
-          },
           {
             "type": "command",
             "command": "bash \"$CLAUDE_PROJECT_DIR/.claude/hooks/remind-tests.sh\"",
